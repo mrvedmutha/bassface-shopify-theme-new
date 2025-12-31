@@ -1,0 +1,17 @@
+{
+  "type": "header",
+  "name": "Header",
+  "sections": {
+    "ipod-header": {
+      "type": "ipod-header",
+      "settings": {
+        "logo_alt": "Bassface",
+        "badge_text": "MERCH",
+        "fallback_title": "Browse Products"
+      }
+    }
+  },
+  "order": [
+    "ipod-header"
+  ]
+}

@@ -1,0 +1,336 @@
+{%- comment -%}
+  iPod Header Section
+  Displays logo on left, badge + product title on right
+  Product title updates dynamically from carousel
+{%- endcomment -%}
+
+<header class="ipod-header" role="banner" data-ipod-header>
+  <div class="ipod-header__container">
+
+    {%- comment -%} Logo {%- endcomment -%}
+    <div class="ipod-header__logo">
+      <a href="{{ routes.root_url }}" aria-label="{{ section.settings.logo_alt | default: 'Bassface' }}">
+        {%- if section.settings.logo -%}
+          {{ section.settings.logo | image_url: width: 500 | image_tag:
+            loading: 'eager',
+            width: 248,
+            height: 80,
+            alt: section.settings.logo_alt,
+            class: 'ipod-header__logo-img'
+          }}
+        {%- else -%}
+          {% render 'icon', name: 'logo' %}
+        {%- endif -%}
+      </a>
+    </div>
+
+    {%- comment -%} Right side: Badge + Product Title {%- endcomment -%}
+    <div class="ipod-header__right">
+
+      {%- comment -%} Badge {%- endcomment -%}
+      <div class="ipod-header__badge">
+        <span class="ipod-header__badge-text">{{ section.settings.badge_text | default: 'MERCH' }}</span>
+      </div>
+
+      {%- comment -%} Product Title (Dynamic) {%- endcomment -%}
+      <div class="ipod-header__title-container" data-title-container>
+        <h1 class="ipod-header__title" data-product-title>
+          {{ section.settings.fallback_title | default: 'Browse Products' }}
+        </h1>
+      </div>
+
+    </div>
+
+  </div>
+</header>
+
+{% stylesheet %}
+.ipod-header {
+  position: relative;
+  width: 100%;
+  height: var(--header-height, 80px);
+  background: var(--color-bg, #F3F2EC);
+  z-index: var(--z-header, 100);
+}
+
+.ipod-header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  padding: 0 var(--bassface-page-margin, 16px);
+  max-width: 100%;
+}
+
+.ipod-header__logo {
+  flex-shrink: 0;
+}
+
+.ipod-header__logo a {
+  display: block;
+  line-height: 0;
+  color: var(--color-text, #000000);
+}
+
+.ipod-header__logo-img,
+.ipod-header__logo .icon-logo {
+  width: 180px;
+  height: 58px;
+  object-fit: contain;
+}
+
+.ipod-header__right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-shrink: 1;
+  min-width: 0;
+}
+
+.ipod-header__badge {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 6px 16px 4px;
+  background: #000000;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.ipod-header__badge-text {
+  font-family: var(--font-primary, 'Montserrat', sans-serif);
+  font-weight: var(--weight-bold, 700);
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: -0.0002em;
+  text-transform: uppercase;
+  color: var(--color-text-light, #F3F2EC);
+  white-space: nowrap;
+}
+
+.ipod-header__title-container {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.ipod-header__title {
+  font-family: var(--font-primary, 'Montserrat', sans-serif);
+  font-weight: var(--weight-medium, 500);
+  font-size: 16px;
+  line-height: 23px;
+  letter-spacing: -0.0002em;
+  color: var(--color-text, #000000);
+  margin: 0;
+  white-space: nowrap;
+  transition: transform var(--duration-normal, 300ms) var(--ease-out);
+}
+
+.ipod-header__title--marquee {
+  display: inline-block;
+  animation: marquee-scroll linear infinite;
+  will-change: transform;
+}
+
+@keyframes marquee-scroll {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-100%); }
+}
+
+.ipod-header__title--marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ipod-header__title--marquee {
+    animation: none;
+    text-overflow: ellipsis;
+    overflow: hidden;
+  }
+}
+
+@media (min-width: 834px) {
+  .ipod-header__logo-img,
+  .ipod-header__logo .icon-logo {
+    width: 220px;
+    height: 70px;
+  }
+
+  .ipod-header__right {
+    gap: 24px;
+  }
+
+  .ipod-header__badge {
+    padding: 7px 20px 5px;
+    border-radius: 8px;
+  }
+
+  .ipod-header__badge-text {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .ipod-header__title {
+    font-size: 20px;
+    line-height: 29px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .ipod-header__logo-img,
+  .ipod-header__logo .icon-logo {
+    width: 248px;
+    height: 80px;
+  }
+
+  .ipod-header__right {
+    gap: 32px;
+  }
+
+  .ipod-header__badge {
+    padding: 8px 24px 6px;
+    border-radius: 8px;
+  }
+
+  .ipod-header__badge-text {
+    font-size: 16px;
+    line-height: 23px;
+  }
+
+  .ipod-header__title {
+    font-size: 24px;
+    line-height: 35px;
+  }
+}
+{% endstylesheet %}
+
+{% javascript %}
+(function() {
+  const header = document.querySelector('[data-ipod-header]');
+  const titleElement = document.querySelector('[data-product-title]');
+  const titleContainer = document.querySelector('[data-title-container]');
+
+  if (!header || !titleElement || !titleContainer) return;
+
+  let currentProductHandle = null;
+  let marqueeCheckTimeout = null;
+
+  function updateProductTitle(productData) {
+    if (!productData || !productData.title) return;
+    if (currentProductHandle === productData.handle) return;
+
+    currentProductHandle = productData.handle;
+    titleElement.textContent = productData.title;
+    checkMarquee();
+  }
+
+  function checkMarquee() {
+    if (marqueeCheckTimeout) clearTimeout(marqueeCheckTimeout);
+
+    marqueeCheckTimeout = setTimeout(() => {
+      const containerWidth = titleContainer.offsetWidth;
+      const textWidth = titleElement.scrollWidth;
+
+      if (textWidth > containerWidth) {
+        activateMarquee(textWidth, containerWidth);
+      } else {
+        deactivateMarquee();
+      }
+    }, 50);
+  }
+
+  function activateMarquee(textWidth, containerWidth) {
+    const overflowAmount = textWidth - containerWidth;
+    const duration = Math.max(3, overflowAmount / 50);
+
+    titleElement.classList.add('ipod-header__title--marquee');
+    titleElement.style.animationDuration = `${duration}s`;
+  }
+
+  function deactivateMarquee() {
+    titleElement.classList.remove('ipod-header__title--marquee');
+    titleElement.style.animationDuration = '';
+  }
+
+  function debounce(func, wait) {
+    let timeout;
+    return function executedFunction(...args) {
+      const later = () => {
+        clearTimeout(timeout);
+        func(...args);
+      };
+      clearTimeout(timeout);
+      timeout = setTimeout(later, wait);
+    };
+  }
+
+  const debouncedUpdate = debounce(updateProductTitle, 100);
+
+  if (window.Bassface) {
+    Bassface.on('product:changed', (data) => {
+      debouncedUpdate(data);
+    });
+  }
+
+  const debouncedResize = debounce(() => {
+    if (titleElement.textContent) checkMarquee();
+  }, 250);
+
+  window.addEventListener('resize', debouncedResize);
+
+  titleElement.addEventListener('mouseenter', () => {
+    if (titleElement.classList.contains('ipod-header__title--marquee')) {
+      titleElement.style.animationPlayState = 'paused';
+    }
+  });
+
+  titleElement.addEventListener('mouseleave', () => {
+    if (titleElement.classList.contains('ipod-header__title--marquee')) {
+      titleElement.style.animationPlayState = 'running';
+    }
+  });
+
+  window.BassfaceHeader = { updateTitle: updateProductTitle };
+})();
+{% endjavascript %}
+
+{% schema %}
+{
+  "name": "iPod Header",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Logo Image",
+      "info": "Upload the Bassface logo (248x80px recommended)"
+    },
+    {
+      "type": "text",
+      "id": "logo_alt",
+      "label": "Logo Alt Text",
+      "default": "Bassface"
+    },
+    {
+      "type": "text",
+      "id": "badge_text",
+      "label": "Badge Text",
+      "default": "MERCH",
+      "info": "Static badge text (future: will be dynamic)"
+    },
+    {
+      "type": "text",
+      "id": "fallback_title",
+      "label": "Fallback Product Title",
+      "default": "Browse Products",
+      "info": "Shown when no product is selected"
+    }
+  ],
+  "presets": [
+    {
+      "name": "iPod Header"
+    }
+  ]
+}
+{% endschema %}

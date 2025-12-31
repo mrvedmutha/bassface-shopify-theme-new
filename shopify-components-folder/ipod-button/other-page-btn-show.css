@@ -1,0 +1,196 @@
+.other-pages-btn-show {
+  /* Butto Inner */
+
+  position: absolute;
+  width: 224px;
+  height: 48px;
+  left: 675.12px;
+  top: 857px;
+
+  /* Rectangle 5 */
+
+  position: absolute;
+  width: 224px;
+  height: 48px;
+  left: 675.12px;
+  top: 857px;
+
+  background: #e62727;
+  border-radius: 32px;
+
+  /* Rectangle 6 */
+
+  position: absolute;
+  width: 215.94px;
+  height: 46.74px;
+  left: 678.03px;
+  top: 857.63px;
+
+  background: #e62727;
+  border-radius: 32px;
+
+  /* Rectangle 7 */
+
+  position: absolute;
+  width: 216px;
+  height: 40px;
+  left: 679.12px;
+  top: 861px;
+
+  background: #f3f2ec;
+  box-shadow: inset 1px 1px 2px rgba(0, 0, 0, 0.25);
+  border-radius: 32px;
+
+  /* close-x-svgrepo-com 1 */
+
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  left: 775px;
+  top: 867.96px;
+
+  /* Vector */
+
+  position: absolute;
+  left: 20.83%;
+  right: 20.83%;
+  top: 20.83%;
+  bottom: 20.83%;
+
+  background: #0f1729;
+
+  /* Clip path group */
+
+  position: absolute;
+  left: 58.82%;
+  right: 39.51%;
+  top: 84.76%;
+  bottom: 12.89%;
+
+  transform: rotate(-180deg);
+
+  /* clippath */
+
+  position: absolute;
+  left: 58.82%;
+  right: 39.51%;
+  top: 84.76%;
+  bottom: 12.89%;
+
+  transform: rotate(-180deg);
+
+  /* Vector */
+
+  position: absolute;
+  left: 58.82%;
+  right: 39.51%;
+  top: 84.76%;
+  bottom: 12.89%;
+
+  background: #000000;
+  transform: rotate(-180deg);
+
+  /* Group */
+
+  position: absolute;
+  left: 58.94%;
+  right: 39.57%;
+  top: 85.11%;
+  bottom: 13.24%;
+
+  transform: rotate(-180deg);
+
+  /* Group */
+
+  position: absolute;
+  left: 58.94%;
+  right: 39.57%;
+  top: 85.11%;
+  bottom: 13.24%;
+
+  transform: rotate(-180deg);
+
+  /* Vector */
+
+  position: absolute;
+  left: 58.94%;
+  right: 40.47%;
+  top: 85.11%;
+  bottom: 13.24%;
+
+  background: #000000;
+  transform: rotate(-180deg);
+
+  /* Vector */
+
+  position: absolute;
+  left: 59.36%;
+  right: 39.57%;
+  top: 85.11%;
+  bottom: 13.24%;
+
+  background: #000000;
+  transform: rotate(-180deg);
+
+  /* Clip path group */
+
+  position: absolute;
+  left: 48.82%;
+  right: 49.51%;
+  top: 84.76%;
+  bottom: 12.89%;
+
+  /* clippath */
+
+  position: absolute;
+  left: 48.82%;
+  right: 49.51%;
+  top: 84.76%;
+  bottom: 12.89%;
+
+  /* Vector */
+
+  position: absolute;
+  left: 48.82%;
+  right: 49.51%;
+  top: 84.76%;
+  bottom: 12.89%;
+
+  background: #000000;
+
+  /* Group */
+
+  position: absolute;
+  left: 48.87%;
+  right: 49.64%;
+  top: 85.11%;
+  bottom: 13.24%;
+
+  /* Group */
+
+  position: absolute;
+  left: 48.87%;
+  right: 49.64%;
+  top: 85.11%;
+  bottom: 13.24%;
+
+  /* Vector */
+
+  position: absolute;
+  left: 49.77%;
+  right: 49.64%;
+  top: 85.11%;
+  bottom: 13.24%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 48.87%;
+  right: 50.05%;
+  top: 85.11%;
+  bottom: 13.24%;
+
+  background: #000000;
+}

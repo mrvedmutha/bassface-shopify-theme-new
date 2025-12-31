@@ -1,0 +1,1043 @@
+.homepage-tablet {
+  /* iPad Pro 11" - 1 */
+
+  position: relative;
+  width: 834px;
+  height: 1194px;
+
+  background: #f3f2ec;
+
+  /* header */
+
+  position: absolute;
+  width: 834px;
+  height: 120px;
+  left: 0px;
+  top: 0px;
+
+  /* bassface-logo-black 1 */
+
+  position: absolute;
+  width: 144px;
+  height: 48px;
+  left: 32px;
+  top: 40px;
+
+  /* Group 1 */
+
+  position: absolute;
+  width: 144px;
+  height: 48px;
+  left: 0px;
+  top: 0px;
+
+  /* Group */
+
+  position: absolute;
+  left: 0%;
+  right: 66.79%;
+  top: 0%;
+  bottom: 0%;
+
+  /* Vector */
+
+  position: absolute;
+  left: 1.94%;
+  right: 68.71%;
+  top: 5.98%;
+  bottom: 5.97%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 0%;
+  right: 96.31%;
+  top: 44.52%;
+  bottom: 44.48%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 29.57%;
+  right: 66.79%;
+  top: 44.52%;
+  bottom: 44.47%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 14.81%;
+  right: 81.53%;
+  top: 0%;
+  bottom: 88.96%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 14.81%;
+  right: 81.53%;
+  top: 89.03%;
+  bottom: 0%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 27.63%;
+  right: 68.71%;
+  top: 66.66%;
+  bottom: 22.34%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 1.97%;
+  right: 94.37%;
+  top: 22.39%;
+  bottom: 66.6%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 7.42%;
+  right: 88.92%;
+  top: 6.02%;
+  bottom: 82.99%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 22.23%;
+  right: 74.11%;
+  top: 5.98%;
+  bottom: 83.02%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 1.94%;
+  right: 94.4%;
+  top: 66.87%;
+  bottom: 22.14%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 7.44%;
+  right: 88.9%;
+  top: 82.94%;
+  bottom: 6.05%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 22.18%;
+  right: 74.16%;
+  top: 83.03%;
+  bottom: 5.97%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 27.63%;
+  right: 68.71%;
+  top: 22.36%;
+  bottom: 66.64%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 20.56%;
+  right: 76.43%;
+  top: 73.49%;
+  bottom: 17.44%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 4.29%;
+  right: 92.69%;
+  top: 45.48%;
+  bottom: 45.45%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 25.91%;
+  right: 71.07%;
+  top: 45.49%;
+  bottom: 45.45%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 5.8%;
+  right: 91.19%;
+  top: 29.22%;
+  bottom: 61.71%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 24.54%;
+  right: 72.44%;
+  top: 29.23%;
+  bottom: 61.7%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 9.75%;
+  right: 87.24%;
+  top: 73.49%;
+  bottom: 17.44%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 24.53%;
+  right: 72.45%;
+  top: 61.69%;
+  bottom: 29.24%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 15.14%;
+  right: 81.85%;
+  top: 13.02%;
+  bottom: 77.91%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 5.8%;
+  right: 91.18%;
+  top: 61.73%;
+  bottom: 29.19%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 15.13%;
+  right: 81.85%;
+  top: 78%;
+  bottom: 12.92%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 20.54%;
+  right: 76.45%;
+  top: 17.26%;
+  bottom: 73.67%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 9.75%;
+  right: 87.24%;
+  top: 17.27%;
+  bottom: 73.66%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 11.64%;
+  right: 85.9%;
+  top: 27.13%;
+  bottom: 65.47%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 9.04%;
+  right: 88.5%;
+  top: 57.45%;
+  bottom: 35.16%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 11.64%;
+  right: 85.9%;
+  top: 65.68%;
+  bottom: 26.92%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 21.85%;
+  right: 75.69%;
+  top: 35%;
+  bottom: 57.6%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 9.04%;
+  right: 88.5%;
+  top: 35.31%;
+  bottom: 57.3%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 21.84%;
+  right: 75.69%;
+  top: 57.76%;
+  bottom: 34.85%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 22.79%;
+  right: 74.76%;
+  top: 46.31%;
+  bottom: 46.29%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 15.41%;
+  right: 82.13%;
+  top: 68.66%;
+  bottom: 23.94%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 19.17%;
+  right: 78.37%;
+  top: 27.12%;
+  bottom: 65.48%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 7.99%;
+  right: 89.55%;
+  top: 46.32%;
+  bottom: 46.29%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 15.41%;
+  right: 82.13%;
+  top: 24.01%;
+  bottom: 68.58%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 19.15%;
+  right: 78.39%;
+  top: 65.61%;
+  bottom: 26.98%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 11.7%;
+  right: 86.52%;
+  top: 54.28%;
+  bottom: 40.36%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 11.09%;
+  right: 87.12%;
+  top: 47.34%;
+  bottom: 47.3%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 18.05%;
+  right: 80.17%;
+  top: 59.49%;
+  bottom: 35.16%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 11.69%;
+  right: 86.53%;
+  top: 40.39%;
+  bottom: 54.24%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 19.82%;
+  right: 78.4%;
+  top: 54.29%;
+  bottom: 40.34%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 15.75%;
+  right: 82.47%;
+  top: 33.35%;
+  bottom: 61.29%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 15.75%;
+  right: 82.47%;
+  top: 61.43%;
+  bottom: 33.2%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 19.82%;
+  right: 78.4%;
+  top: 40.39%;
+  bottom: 54.25%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 13.41%;
+  right: 84.81%;
+  top: 59.48%;
+  bottom: 35.16%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 20.4%;
+  right: 77.82%;
+  top: 47.34%;
+  bottom: 47.3%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 18.05%;
+  right: 80.17%;
+  top: 35.31%;
+  bottom: 59.34%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 13.42%;
+  right: 84.8%;
+  top: 35.31%;
+  bottom: 59.34%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 13.86%;
+  right: 85.02%;
+  top: 52.12%;
+  bottom: 44.51%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 18.6%;
+  right: 80.28%;
+  top: 48.33%;
+  bottom: 48.29%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 17.34%;
+  right: 81.54%;
+  top: 54.9%;
+  bottom: 41.72%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 14.82%;
+  right: 84.06%;
+  top: 54.91%;
+  bottom: 41.72%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 13.57%;
+  right: 85.31%;
+  top: 48.34%;
+  bottom: 48.29%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 14.82%;
+  right: 84.06%;
+  top: 41.84%;
+  bottom: 54.79%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 16.08%;
+  right: 82.8%;
+  top: 55.86%;
+  bottom: 40.77%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 17.34%;
+  right: 81.54%;
+  top: 41.84%;
+  bottom: 54.79%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 18.27%;
+  right: 80.61%;
+  top: 44.56%;
+  bottom: 52.06%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 13.86%;
+  right: 85.02%;
+  top: 44.55%;
+  bottom: 52.07%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 16.08%;
+  right: 82.79%;
+  top: 40.64%;
+  bottom: 55.97%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 18.27%;
+  right: 80.61%;
+  top: 52.12%;
+  bottom: 44.5%;
+
+  background: #000000;
+
+  /* Group */
+
+  position: absolute;
+  left: 37.64%;
+  right: 0%;
+  top: 38.35%;
+  bottom: 32.81%;
+
+  /* Vector */
+
+  position: absolute;
+  left: 37.64%;
+  right: 55.7%;
+  top: 38.36%;
+  bottom: 32.83%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 44.99%;
+  right: 47.02%;
+  top: 38.4%;
+  bottom: 32.82%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 53.61%;
+  right: 39.45%;
+  top: 38.35%;
+  bottom: 32.81%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 62.02%;
+  right: 31.04%;
+  top: 38.35%;
+  bottom: 32.81%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 70.66%;
+  right: 23.05%;
+  top: 38.4%;
+  bottom: 32.81%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 77.32%;
+  right: 14.69%;
+  top: 38.4%;
+  bottom: 32.82%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 85.56%;
+  right: 7.71%;
+  top: 38.42%;
+  bottom: 32.81%;
+
+  background: #000000;
+
+  /* Vector */
+
+  position: absolute;
+  left: 93.22%;
+  right: 0%;
+  top: 38.36%;
+  bottom: 32.82%;
+
+  background: #000000;
+
+  /* New Badge */
+
+  /* Auto layout */
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 24px;
+  gap: 10px;
+
+  position: absolute;
+  width: 69px;
+  height: 22px;
+  left: 523px;
+  top: 52px;
+
+  background: #000000;
+  border-radius: 8px;
+
+  /* MERCH */
+
+  width: 44px;
+  height: 17px;
+
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 17px;
+  letter-spacing: -0.0002em;
+
+  color: #f3f2ec;
+
+  /* Inside auto layout */
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+
+  /* HARDWELL T-SHIRT */
+
+  position: absolute;
+  width: 180px;
+  height: 21px;
+  left: 622px;
+  top: 52px;
+
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 23px;
+  letter-spacing: -0.0002em;
+
+  color: #000000;
+
+  /* Deadmau5JBox-IMG01 1 */
+
+  position: absolute;
+  width: 840px;
+  height: 840px;
+  left: calc(50% - 840px / 2);
+  top: 88px;
+
+  background: url(Deadmau5JBox-IMG01.png);
+
+  /* Deadmau5JBox-IMG01 2 */
+
+  position: absolute;
+  width: 544px;
+  height: 544px;
+  left: 565.56px;
+  top: 284.56px;
+
+  background: url(Deadmau5JBox-IMG01.png);
+
+  /* Player Button */
+
+  position: absolute;
+  width: 264px;
+  height: 264px;
+  left: calc(50% - 264px / 2);
+  top: 898px;
+
+  /* Ellipse 1 */
+
+  position: absolute;
+  width: 264px;
+  height: 264px;
+  left: 285px;
+  top: 898px;
+
+  background: #e62727;
+
+  /* Ellipse 2 */
+
+  position: absolute;
+  width: 125.4px;
+  height: 125.4px;
+  left: 354.3px;
+  top: 967.3px;
+
+  background: #f3f3f3;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+  /* MENU */
+
+  position: absolute;
+  width: 89.1px;
+  height: 26.4px;
+  left: 371.62px;
+  top: 920.28px;
+
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 29px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+
+  color: #f3f3f3;
+
+  /* player-previous-next-filled 1 */
+
+  position: absolute;
+  width: 34.74px;
+  height: 34.74px;
+  left: 298.89px;
+  top: 1012.63px;
+
+  /* Clip path group */
+
+  position: absolute;
+  left: 0%;
+  right: 0%;
+  top: 0%;
+  bottom: 0%;
+
+  /* clippath */
+
+  position: absolute;
+  left: 0%;
+  right: 0%;
+  top: 0%;
+  bottom: 0%;
+
+  /* Vector */
+
+  position: absolute;
+  left: 0%;
+  right: 0%;
+  top: 0%;
+  bottom: 0%;
+
+  background: #000000;
+
+  /* Group */
+
+  position: absolute;
+  left: 3.13%;
+  right: 7.29%;
+  top: 14.79%;
+  bottom: 14.79%;
+
+  /* Group */
+
+  position: absolute;
+  left: 3.13%;
+  right: 7.29%;
+  top: 14.79%;
+  bottom: 14.79%;
+
+  /* Vector */
+
+  position: absolute;
+  left: 57.29%;
+  right: 7.29%;
+  top: 14.79%;
+  bottom: 14.79%;
+
+  background: #f3f3f3;
+
+  /* Vector */
+
+  position: absolute;
+  left: 3.13%;
+  right: 32.29%;
+  top: 14.79%;
+  bottom: 14.79%;
+
+  background: #f3f3f3;
+
+  /* player-previous-next-filled 2 */
+
+  position: absolute;
+  width: 34.74px;
+  height: 34.74px;
+  left: 500.37px;
+  top: 1012.63px;
+
+  transform: rotate(-180deg);
+
+  /* Clip path group */
+
+  position: absolute;
+  left: 0%;
+  right: 0%;
+  top: 0%;
+  bottom: 0%;
+
+  transform: rotate(-180deg);
+
+  /* clippath */
+
+  position: absolute;
+  left: 0%;
+  right: 0%;
+  top: 0%;
+  bottom: 0%;
+
+  transform: rotate(-180deg);
+
+  /* Vector */
+
+  position: absolute;
+  left: 0%;
+  right: 0%;
+  top: 0%;
+  bottom: 0%;
+
+  background: #000000;
+  transform: rotate(-180deg);
+
+  /* Group */
+
+  position: absolute;
+  left: 7.29%;
+  right: 3.13%;
+  top: 14.79%;
+  bottom: 14.79%;
+
+  transform: rotate(-180deg);
+
+  /* Group */
+
+  position: absolute;
+  left: 7.29%;
+  right: 3.13%;
+  top: 14.79%;
+  bottom: 14.79%;
+
+  transform: rotate(-180deg);
+
+  /* Vector */
+
+  position: absolute;
+  left: 7.29%;
+  right: 57.29%;
+  top: 14.79%;
+  bottom: 14.79%;
+
+  background: #f3f3f3;
+  transform: rotate(-180deg);
+
+  /* Vector */
+
+  position: absolute;
+  left: 32.29%;
+  right: 3.13%;
+  top: 14.79%;
+  bottom: 14.79%;
+
+  background: #f3f3f3;
+  transform: rotate(-180deg);
+
+  /* play-pause-filled 1 */
+
+  position: absolute;
+  width: 39.6px;
+  height: 26.4px;
+  left: 401.37px;
+  top: 1116.84px;
+
+  /* Vector */
+
+  position: absolute;
+  left: 0%;
+  right: 12.28%;
+  top: 0%;
+  bottom: -5.26%;
+
+  background: #f3f3f3;
+
+  /* Deadmau5JBox-IMG01 5 */
+
+  position: absolute;
+  width: 544px;
+  height: 544px;
+  left: -283.92px;
+  top: 284.56px;
+
+  background: url(Deadmau5JBox-IMG01.png);
+}

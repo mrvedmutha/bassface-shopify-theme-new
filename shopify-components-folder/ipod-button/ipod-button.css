@@ -1,0 +1,127 @@
+.ipod-button__wrapper {
+  /* Player Button */
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  left: 42px;
+  top: 33px;
+}
+
+.ipod-button__container-outer-circle {
+  /* Ellipse 1 */
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  left: 42px;
+  top: 33px;
+  background: #e62727;
+  /* Outer Circle */
+}
+.ipod-button__menu-text {
+  /* MENU */
+  position: absolute;
+  width: 108px;
+  height: 32px;
+  left: 147px;
+  top: 60px;
+
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 39px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #f3f2ec;
+}
+
+.ipod-button__inner-circle {
+  /* Ellipse 2 */
+  position: absolute;
+  width: 152px;
+  height: 152px;
+  left: 126px;
+  top: 117px;
+  background: #f3f2ec;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.ipod-button__prev-next-btn {
+  /* player-previous-next-filled 1 */
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  left: 62px;
+  top: 169px;
+}
+
+.ipod-button__touch-scroll-rotate-transperant-path-ellipse {
+  /* stroke path inner circle scroll */
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  left: 420px;
+  top: 73px;
+}
+
+.ipod-button__touch-scroll-rotate-scroll-ellipse {
+  /* Ellipse 3 */
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  left: 616px;
+  top: 105px;
+  background: rgba(243, 242, 236, 0.3);
+}
+
+.ipod-button__stop-button {
+  /* Rectangle 4 */
+
+  position: absolute;
+  left: 59.86%;
+  right: 37.92%;
+  top: 29.1%;
+  bottom: 67.77%;
+
+  background: #f3f2ec;
+  border-radius: 8px;
+}
+
+.ipod-button___cart-number-notification-badge {
+  /* Group 3 */
+
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  left: 1260px;
+  top: 53px;
+
+  /* Ellipse 5 */
+
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  left: 1260px;
+  top: 53px;
+
+  background: #000000;
+
+  /* 1 */
+
+  position: absolute;
+  width: 7px;
+  height: 20px;
+  left: 1268px;
+  top: 55px;
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 20px;
+  /* identical to box height */
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #f3f2ec;
+}

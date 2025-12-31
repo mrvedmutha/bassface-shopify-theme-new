@@ -1,0 +1,129 @@
+<script>
+/**
+ * Bassface State Manager
+ * Central state management for the Bassface theme
+ */
+window.Bassface = {
+  // Application State
+  state: {
+    menuOpen: false,
+    modalOpen: false,
+    musicPlaying: false,
+    currentProductIndex: 0,
+    currentProductHandle: null,
+    currentProductTitle: null,
+    products: [],
+    cartCount: {{ cart.item_count | default: 0 }}
+  },
+
+  // Event Bus
+  events: new EventTarget(),
+
+  /**
+   * Emit custom event
+   * @param {string} eventName - Name of the event
+   * @param {Object} detail - Event details
+   */
+  emit(eventName, detail = {}) {
+    this.events.dispatchEvent(new CustomEvent(eventName, { detail }));
+    if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
+      console.log(`[Bassface] ${eventName}`, detail);
+    }
+  },
+
+  /**
+   * Subscribe to event
+   * @param {string} eventName - Name of the event
+   * @param {Function} callback - Callback function
+   */
+  on(eventName, callback) {
+    this.events.addEventListener(eventName, (e) => callback(e.detail));
+  },
+
+  /**
+   * Toggle menu open/close
+   */
+  toggleMenu() {
+    this.state.menuOpen = !this.state.menuOpen;
+    document.body.classList.toggle('menu-open', this.state.menuOpen);
+    this.emit('menu:toggled', { open: this.state.menuOpen });
+  },
+
+  /**
+   * Open product modal
+   * @param {string} productHandle - Product handle
+   */
+  openModal(productHandle) {
+    this.state.modalOpen = true;
+    this.state.currentProductHandle = productHandle;
+    document.body.classList.add('modal-open');
+    window.location.hash = productHandle;
+    this.emit('modal:opened', { handle: productHandle });
+  },
+
+  /**
+   * Close product modal
+   */
+  closeModal() {
+    this.state.modalOpen = false;
+    document.body.classList.remove('modal-open');
+    window.location.hash = '';
+    this.emit('modal:closed');
+  },
+
+  /**
+   * Set current product
+   * @param {number} index - Product index
+   * @param {string} handle - Product handle
+   * @param {string} title - Product title
+   * @param {string} type - Product type
+   */
+  setCurrentProduct(index, handle, title, type) {
+    this.state.currentProductIndex = index;
+    this.state.currentProductHandle = handle;
+    this.state.currentProductTitle = title;
+    this.emit('product:changed', { index, handle, title, type });
+  },
+
+  /**
+   * Toggle music playback
+   */
+  toggleMusic() {
+    this.state.musicPlaying = !this.state.musicPlaying;
+    this.emit('music:toggled', { playing: this.state.musicPlaying });
+  },
+
+  /**
+   * Update cart count
+   * @param {number} count - New cart count
+   */
+  updateCart(count) {
+    this.state.cartCount = count;
+    this.emit('cart:updated', { count });
+  }
+};
+
+// Initialize on DOM ready
+document.addEventListener('DOMContentLoaded', () => {
+  // Check for hash on page load (for modal)
+  if (window.location.hash) {
+    const handle = window.location.hash.slice(1);
+    if (handle && handle !== '') {
+      Bassface.openModal(handle);
+    }
+  }
+
+  // Listen for hash changes
+  window.addEventListener('hashchange', () => {
+    const hash = window.location.hash.slice(1);
+    if (hash) {
+      Bassface.openModal(hash);
+    } else {
+      Bassface.closeModal();
+    }
+  });
+
+  // Emit ready event
+  Bassface.emit('bassface:ready');
+});
+</script>

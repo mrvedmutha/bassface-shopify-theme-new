@@ -1,0 +1,40 @@
+.badge {
+  /* New Badge */
+
+  /* Auto layout */
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 6px 24px;
+  gap: 10px;
+
+  position: absolute;
+  width: 114px;
+  height: 38px;
+  left: 966px;
+  top: 594px;
+
+  background: #000000;
+  border-radius: 8px;
+
+  /* MERCH */
+
+  width: 66px;
+  height: 26px;
+
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 26px;
+  /* identical to box height */
+  letter-spacing: -0.0002em;
+
+  color: #f3f2ec;
+
+  /* Inside auto layout */
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}

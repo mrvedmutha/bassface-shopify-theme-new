@@ -1,0 +1,151 @@
+.menu-button-drawer-show {
+  /* Mennu Bar */
+
+  position: absolute;
+  width: 432px;
+  height: 48px;
+  left: 42px;
+  top: 469px;
+
+  /* Rectangle 1 */
+
+  position: absolute;
+  width: 432px;
+  height: 48px;
+  left: 42px;
+  top: 469px;
+
+  background: #000000;
+  border-radius: 8px;
+
+  /* Rectangle 2 */
+
+  position: absolute;
+  width: 96px;
+  height: 32px;
+  left: 50px;
+  top: 477px;
+
+  background: #f3f2ec;
+  border-radius: 8px;
+
+  /* SHOP */
+
+  position: absolute;
+  width: 49px;
+  height: 20px;
+  left: 74px;
+  top: 483px;
+
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 20px;
+  /* identical to box height */
+  display: flex;
+  align-items: center;
+  text-align: center;
+
+  color: #000000;
+
+  /* ABOUT */
+
+  position: absolute;
+  width: 61px;
+  height: 20px;
+  left: 178px;
+  top: 483px;
+
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 20px;
+  /* identical to box height */
+  display: flex;
+  align-items: center;
+
+  color: #f3f2ec;
+
+  /* CONTACT */
+
+  position: absolute;
+  width: 81px;
+  height: 20px;
+  left: 271px;
+  top: 483px;
+
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 20px;
+  /* identical to box height */
+  display: flex;
+  align-items: center;
+
+  color: #f3f2ec;
+
+  /* search-magnify-magnifier-glass-svgrepo-com 1 */
+
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  left: 384px;
+  top: 481px;
+
+  /* Icons */
+
+  position: absolute;
+  left: -1000%;
+  right: -900%;
+  top: -200%;
+  bottom: -950%;
+
+  /* Icons1 */
+
+  position: absolute;
+  left: 12.6%;
+  right: 12.68%;
+  top: 12.7%;
+  bottom: 12.39%;
+
+  /* Vector */
+
+  position: absolute;
+  left: 61.34%;
+  right: 12.68%;
+  top: 60.99%;
+  bottom: 12.39%;
+
+  background: #f3f2ec;
+
+  /* Vector */
+
+  position: absolute;
+  left: 12.6%;
+  right: 24.91%;
+  top: 12.7%;
+  bottom: 24.75%;
+
+  background: #f3f2ec;
+
+  /* cart-shopping-filled 1 */
+
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  left: 424px;
+  top: 481px;
+
+  /* Vector */
+
+  position: absolute;
+  left: 0%;
+  right: 0%;
+  top: 0%;
+  bottom: 0%;
+
+  background: #f3f2ec;
+}
